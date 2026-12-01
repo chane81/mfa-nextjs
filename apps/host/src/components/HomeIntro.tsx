@@ -12,9 +12,9 @@ export function HomeIntro() {
         Next.js 16 host + 런타임 Module Federation
       </h1>
       <p className="text-sm leading-[1.7] text-muted">
-        이 페이지의 뼈대(헤더 · 레이아웃 · 라우팅)는 <strong>host</strong> 가
-        SSR 하고, 점선으로 감싸인 영역은 브라우저에서 별도 배포된 remote 번들을
-        받아 그린다.
+        이 페이지의 헤더 · 레이아웃 · 라우팅은 <strong>host</strong> 가 맡는다.
+        점선으로 감싸인 영역은 별도 배포된 remote 로, host 서버가 SSR 하고
+        브라우저에서 hydration 한다.
         <br />
         보라색 = <code>catalog</code> (Vite), 초록색 = <code>cart</code>{' '}
         (Rsbuild).
